@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nome Cognome – Ruolo</title>
+<meta name="description" content="Portfolio di Nome Cognome, [ruolo]. Progetti, esperienza e contatti.">
+<meta property="og:title" content="Nome Cognome – Ruolo">
+<meta property="og:description" content="Progetti, esperienza e contatti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!--
+  COME USARLO
+  1. Sostituisci ogni testo tra [parentesi quadre] con i tuoi dati.
+  2. Duplica o elimina i blocchi <article class="project"> e <li> come ti serve.
+  3. Metti il tuo CV in PDF nella stessa cartella e chiamalo cv.pdf.
+  4. Cambia i colori nelle variabili qui sotto (:root).
+-->
+<style>
+:root{
+  --bg:#f3f5f7; --ink:#14213d; --muted:#586272; --line:#d3d9e1; --accent:#1f5f8b; --accent-ink:#fff;
+  --pad:clamp(1.25rem,5vw,3rem);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1624; --ink:#eaeef5; --muted:#9aa5b8; --line:#26324a; --accent:#6bb3e0; --accent-ink:#0f1624}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:46rem;margin:0 auto;padding:0 var(--pad)}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h1{font-size:clamp(2.6rem,10vw,4.5rem);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 1rem}
+h2{font-size:1.5rem;letter-spacing:-.01em;margin:0 0 1.5rem}
+h3{font-size:1.2rem;margin:0}
+p{margin:0 0 1rem;max-width:62ch}
+.hero{padding:clamp(3rem,12vh,6rem) 0 3.5rem;border-top:0}
+.role{font-size:1.25rem;color:var(--muted);margin-bottom:1.5rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-block;padding:.75rem 1.25rem;border-radius:.5rem;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.project{display:grid;gap:.4rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.project:first-of-type{padding-top:0}
+.project:last-of-type{border-bottom:0}
+.meta{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:.4rem 0 0;list-style:none}
+.tags li{font-size:.85rem;padding:.15rem .6rem;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.25rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding-bottom:1.75rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.25rem - 6px);top:.55rem;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.timeline li:last-child{padding-bottom:0}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+
+  <header class="hero">
+    <h1>Nome Cognome</h1>
+    <p class="role">[Il tuo ruolo, es. Sviluppatore web · Graphic designer · Marketing specialist]</p>
+    <p>[Una o due frasi: cosa fai, per chi lo fai e quale risultato porti. Es. "Costruisco siti veloci per piccole attività, con attenzione a SEO e accessibilità."]</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:nome@email.it">Scrivimi</a>
+      <a class="btn ghost" href="cv.pdf">Scarica il CV</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/tuoprofilo">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="progetti">
+    <h2>Progetti</h2>
+
+    <article class="project">
+      <h3>[Nome progetto 1]</h3>
+      <p class="meta">[Anno] – [Il tuo ruolo nel progetto]</p>
+      <p>[Il problema, cosa hai fatto tu, il risultato. Se puoi, aggiungi un numero: "ridotto i tempi del 30%".]</p>
+      <ul class="tags"><li>[Strumento]</li><li>[Strumento]</li><li>[Competenza]</li></ul>
+      <p><a href="https://link-al-progetto.it">Vedi il progetto</a></p>
+    </article>
+
+    <article class="project">
+      <h3>[Nome progetto 2]</h3>
+      <p class="meta">[Anno] – [Il tuo ruolo nel progetto]</p>
+      <p>[Problema, azione, risultato.]</p>
+      <ul class="tags"><li>[Strumento]</li><li>[Strumento]</li></ul>
+      <p><a href="https://link-al-progetto.it">Vedi il progetto</a></p>
+    </article>
+
+    <article class="project">
+      <h3>[Nome progetto 3]</h3>
+      <p class="meta">[Anno] – [Il tuo ruolo nel progetto]</p>
+      <p>[Problema, azione, risultato.]</p>
+      <ul class="tags"><li>[Strumento]</li><li>[Competenza]</li></ul>
+      <p><a href="https://link-al-progetto.it">Vedi il progetto</a></p>
+    </article>
+  </section>
+
+  <section id="esperienza">
+    <h2>Esperienza e formazione</h2>
+    <ul class="timeline">
+      <li>
+        <h3>[Ruolo] presso [Azienda]</h3>
+        <p class="meta">[Mese Anno] – [Mese Anno o "oggi"]</p>
+        <p>[Cosa hai fatto e con quale risultato, in una o due frasi.]</p>
+      </li>
+      <li>
+        <h3>[Ruolo] presso [Azienda]</h3>
+        <p class="meta">[Mese Anno] – [Mese Anno]</p>
+        <p>[Cosa hai fatto e con quale risultato.]</p>
+      </li>
+      <li>
+        <h3>[Titolo di studio o corso]</h3>
+        <p class="meta">[Ente] – [Anno]</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="competenze">
+    <h2>Competenze</h2>
+    <ul class="tags">
+      <li>[Competenza]</li><li>[Competenza]</li><li>[Strumento]</li><li>[Strumento]</li><li>[Lingua: livello]</li>
+    </ul>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <p>[Una frase su cosa cerchi, es. "Cerco un ruolo da [ruolo] in [città o remoto]. Disponibile da [data]."]</p>
+    <p><a href="mailto:nome@email.it">nome@email.it</a> · [Città]</p>
+  </section>
+
+  <footer>© Nome Cognome</footer>
+</main>
+</body>
+</html>
